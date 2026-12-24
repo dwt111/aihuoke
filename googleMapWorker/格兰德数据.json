@@ -1,0 +1,68 @@
+{
+    "task_id": "1111111111111111",
+    "task_date": "2026-04-11",
+    "status": 200,
+    "message": "数据拉取成功",
+    "data": [
+        {
+            "keyword": "DELTA PHARMA",
+            "product_name": "FREE PROMOTIONAL MATERIAL NOTE FOR RE SALE - GLOVES FOR DENTISTS",
+            "trade_date": "2024-03-08",
+            "related_hs_code": "40151900",
+            "input_hs_code": "40151900",
+            "country": "布基纳法索",
+            "country_code": "31",
+            "task_id": "1111111111111111",
+            "task_date": "2026-04-11",
+            "data_source": "格兰德海关数据"
+        },
+        {
+            "keyword": "PROMOPHARM BURKINA FASO",
+            "product_name": "Co-Orixo_Nitrile Gloves_FA_25:PROMOTIONAL MATERIALS[HAVING NO COMMERCIAL VALUE,VALUE FOR CUSTOM",
+            "trade_date": "2024-11-07",
+            "related_hs_code": "40151900",
+            "input_hs_code": "40151900",
+            "country": "布基纳法索",
+            "country_code": "31",
+            "task_id": "1111111111111111",
+            "task_date": "2026-04-11",
+            "data_source": "格兰德海关数据"
+        },
+        {
+            "keyword": "PROJET POUR LA RESILIENCE",
+            "product_name": "Soft Glove nonsterile , white (box of 10",
+            "trade_date": "2023-12-11",
+            "related_hs_code": "40151900",
+            "input_hs_code": "40151900",
+            "country": "布基纳法索",
+            "country_code": "31",
+            "task_id": "1111111111111111",
+            "task_date": "2026-04-11",
+            "data_source": "格兰德海关数据"
+        },
+        {
+            "keyword": "AGENCE SUD PHARMA ASP",
+            "product_name": "DISPOSABLE GLOVES - CLOBEN G",
+            "trade_date": "2023-01-19",
+            "related_hs_code": "40151900",
+            "input_hs_code": "40151900",
+            "country": "布基纳法索",
+            "country_code": "31",
+            "task_id": "1111111111111111",
+            "task_date": "2026-04-11",
+            "data_source": "格兰德海关数据"
+        },
+        {
+            "keyword": "A. PRO MED CLETIO",
+            "product_name": "PROMOTIONAL MATERIAL - GLOVES (27ABEFR43",
+            "trade_date": "2023-11-18",
+            "related_hs_code": "40151900",
+            "input_hs_code": "40151900",
+            "country": "布基纳法索",
+            "country_code": "31",
+            "task_id": "1111111111111111",
+            "task_date": "2026-04-11",
+            "data_source": "格兰德海关数据"
+        }
+    ]
+}

@@ -1,0 +1,272 @@
+{
+    "status": 200,
+    "message": "数据拉取成功",
+    "all_page": 1,
+    "page": "1",
+    "data": [
+        {
+            "company_name": "FAT-SOUM GROUPE",
+            "product_name": "",
+            "trade_date": "2026-03-10",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "DELEGATION DU CICR",
+            "product_name": "",
+            "trade_date": "2026-04-30",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "WEST A PHARMA",
+            "product_name": "",
+            "trade_date": "2026-01-27",
+            "related_hscode": "4015190000",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "SONABEL SOCIETE NATIONALE",
+            "product_name": "KAMFET - ELECTRICAL 2P INSULATING GLOVES- CLASS 4 , PRODUCT SERIES - KL-F",
+            "trade_date": "2026-04-27",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "UNHCR OFFICE IN OUAGADOUGOU",
+            "product_name": "",
+            "trade_date": "2026-03-24",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "PRESIDENCE DU FASO",
+            "product_name": "1MILE EXAM GLOVES",
+            "trade_date": "2026-01-23",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "ETS SAMA",
+            "product_name": "",
+            "trade_date": "2026-01-22",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "DELTA PHARMA",
+            "product_name": "GLOVES SET - FREE PROMOTIONAL MATERIAL NOT FOR RE SALE",
+            "trade_date": "2026-04-30",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "CAMEG",
+            "product_name": "",
+            "trade_date": "2026-04-30",
+            "related_hscode": "4015190000",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "LEADER PHARMA",
+            "product_name": "",
+            "trade_date": "2025-09-18",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "DIRECTION DE LA PROTECTION DE LA SA",
+            "product_name": "",
+            "trade_date": "2025-06-21",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "ZONGO ALİ",
+            "product_name": "",
+            "trade_date": "2026-01-15",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "SOP DRABO",
+            "product_name": "",
+            "trade_date": "2024-05-23",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "AGENCE SUD PHARMA",
+            "product_name": "DISPOSABLE GLOVES - ATMAX",
+            "trade_date": "2026-04-03",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "PROMOPHARM BURKINA FASO",
+            "product_name": "CO-ORIXO_GLOVES KIT_FA_23-24 PROMOTIONAL",
+            "trade_date": "2026-03-17",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "ASD GENERAL TRADING LLC-",
+            "product_name": "JOINT GLOVES, WELDERS GLOVES, GLOVES, YELLOW GLOVES",
+            "trade_date": "2025-01-09",
+            "related_hscode": "401519000019",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "OROKIATOU NACRO",
+            "product_name": "GLOVE",
+            "trade_date": "2025-01-27",
+            "related_hscode": "401519000011",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "PROJET POUR LA RESILIENCE",
+            "product_name": "SOFT GLOVE NONSTERILE , WHITE (BOX OF 100)",
+            "trade_date": "2023-12-11",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "AGENCE D AIDE A LA COOPERATION TECHNIQUE ET AU DEV",
+            "product_name": "",
+            "trade_date": "2025-02-21",
+            "related_hscode": "401519000011",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "EBOMAF ENTREPRISE BONKOUNGOU MAHAMADOU AND FILS 10",
+            "product_name": "NITRILE ELASTIC",
+            "trade_date": "2025-10-17",
+            "related_hscode": "401519000019",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "SIBRI BIO MEDICAL SERVICE",
+            "product_name": "",
+            "trade_date": "2024-06-28",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "SOCIETE COMMERCIALE D'ETUDES DE",
+            "product_name": "",
+            "trade_date": "2024-06-18",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "BZ CLEANING",
+            "product_name": "",
+            "trade_date": "2025-02-27",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "BURKİNA MİNİNG COMPANY SA",
+            "product_name": "",
+            "trade_date": "2023-07-18",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "ZONGO KABRE PEGDWINDE THERESE",
+            "product_name": "",
+            "trade_date": "2020-10-08",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "MR JIM ZONGO",
+            "product_name": "",
+            "trade_date": "2021-05-10",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "ENERGOLD DRILLING EMEA 11 DENE",
+            "product_name": "",
+            "trade_date": "2023-04-19",
+            "related_hscode": "4015190000",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "AVS GLOBAL BF SARL",
+            "product_name": "",
+            "trade_date": "2021-07-13",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "PHOENIX PHARMA",
+            "product_name": "",
+            "trade_date": "2025-03-30",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "CCAP_ TEMA TRANSIT",
+            "product_name": "",
+            "trade_date": "2022-08-02",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "BANQUE DE LUNION",
+            "product_name": "",
+            "trade_date": "2022-09-29",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "KOBOUF LOGISTICS",
+            "product_name": "KITCHEN GLOVES (PALLET),GLOVES,GLOVES (PALLET)",
+            "trade_date": "2026-04-26",
+            "related_hscode": "401519000011",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        },
+        {
+            "company_name": "NOM ET PRENOM: APROMED-CLETIO/IDANI.B. OMAR .WA",
+            "product_name": "PROMOTIONAL MATERIAL - GLOVES (27ABEFR4325E1ZD - 57 - DT.26.09.2023)",
+            "trade_date": "2026-01-13",
+            "related_hscode": "40151900",
+            "input_hscode": "40151900",
+            "country": "布基纳法索"
+        }
+    ]
+}

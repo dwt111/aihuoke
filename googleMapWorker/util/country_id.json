@@ -1,0 +1,1187 @@
+{
+    "31": {
+        "country_zh": "布基纳法索",
+        "country_en": "Burkina Faso",
+        "iso2": "BF"
+    },
+    "10634564": {
+        "country_zh": "多米尼克",
+        "country_en": "Dominica",
+        "iso2": "DM"
+    },
+    "10980617": {
+        "country_zh": "南苏丹",
+        "country_en": "South Sudan",
+        "iso2": "SS"
+    },
+    "10634552": {
+        "country_zh": "刚果（布）",
+        "country_en": "The Republic of Congo",
+        "iso2": "CG"
+    },
+    "10980086": {
+        "country_zh": "几内亚比绍",
+        "country_en": "Guinea-Bissau",
+        "iso2": "GW"
+    },
+    "174": {
+        "country_zh": "圣马力诺",
+        "country_en": "San Marino",
+        "iso2": "SM"
+    },
+    "12": {
+        "country_zh": "奥地利",
+        "country_en": "Austria",
+        "iso2": "AT"
+    },
+    "154": {
+        "country_zh": "安提瓜和巴布达",
+        "country_en": "Antigua and Barbuda",
+        "iso2": "AG"
+    },
+    "108": {
+        "country_zh": "基里巴斯",
+        "country_en": "Kiribati",
+        "iso2": "KI"
+    },
+    "171": {
+        "country_zh": "俄罗斯联邦",
+        "country_en": "Russia",
+        "iso2": "RU"
+    },
+    "23": {
+        "country_zh": "玻利维亚",
+        "country_en": "Bolivia",
+        "iso2": "BO"
+    },
+    "116": {
+        "country_zh": "利比亚",
+        "country_en": "Libya",
+        "iso2": "LY"
+    },
+    "511": {
+        "country_zh": "法属波利尼西亚",
+        "country_en": "French Polynesia",
+        "iso2": "PF"
+    },
+    "87": {
+        "country_zh": "圭亚那",
+        "country_en": "Guyana",
+        "iso2": "GY"
+    },
+    "205": {
+        "country_zh": "突尼斯",
+        "country_en": "Tunisia",
+        "iso2": "TN"
+    },
+    "551521": {
+        "country_zh": "圣基茨和尼维斯",
+        "country_en": "Saint Kitts and Nevis",
+        "iso2": "KN"
+    },
+    "214": {
+        "country_zh": "美国",
+        "country_en": "United States",
+        "iso2": "US"
+    },
+    "4": {
+        "country_zh": "阿尔及利亚",
+        "country_en": "Algeria",
+        "iso2": "DZ"
+    },
+    "67": {
+        "country_zh": "斐济",
+        "country_en": "Fiji",
+        "iso2": "FJ"
+    },
+    "196": {
+        "country_zh": "叙利亚",
+        "country_en": "Syria",
+        "iso2": "SY"
+    },
+    "3": {
+        "country_zh": "阿尔巴尼亚",
+        "country_en": "Albania",
+        "iso2": "AL"
+    },
+    "576261": {
+        "country_zh": "马其顿",
+        "country_en": "Macedonia",
+        "iso2": "MK"
+    },
+    "43": {
+        "country_zh": "中国",
+        "country_en": "China",
+        "iso2": "CN"
+    },
+    "224": {
+        "country_zh": "西撒哈拉",
+        "country_en": "Western Sahara",
+        "iso2": "EH"
+    },
+    "5": {
+        "country_zh": "安道尔",
+        "country_en": "Andorra",
+        "iso2": "AD"
+    },
+    "124": {
+        "country_zh": "马来西亚",
+        "country_en": "Malaysia",
+        "iso2": "MY"
+    },
+    "211": {
+        "country_zh": "乌克兰",
+        "country_en": "Ukraine",
+        "iso2": "UA"
+    },
+    "119": {
+        "country_zh": "卢森堡",
+        "country_en": "Luxembourg",
+        "iso2": "LU"
+    },
+    "83": {
+        "country_zh": "瓜德罗普",
+        "country_en": "Guadeloupe",
+        "iso2": "GP"
+    },
+    "118": {
+        "country_zh": "立陶宛",
+        "country_en": "Lithuania",
+        "iso2": "LT"
+    },
+    "204": {
+        "country_zh": "特立尼达和多巴哥",
+        "country_en": "Trinidad and Tobago",
+        "iso2": "TT"
+    },
+    "225": {
+        "country_zh": "也门",
+        "country_en": "Yemen",
+        "iso2": "YE"
+    },
+    "155": {
+        "country_zh": "阿曼",
+        "country_en": "Oman",
+        "iso2": "OM"
+    },
+    "138": {
+        "country_zh": "摩洛哥",
+        "country_en": "Morocco",
+        "iso2": "MA"
+    },
+    "11": {
+        "country_zh": "澳大利亚",
+        "country_en": "Australia",
+        "iso2": "AU"
+    },
+    "136": {
+        "country_zh": "蒙古",
+        "country_en": "Mongolia",
+        "iso2": "MN"
+    },
+    "218": {
+        "country_zh": "梵蒂冈",
+        "country_en": "Vatican City",
+        "iso2": "VA"
+    },
+    "22": {
+        "country_zh": "不丹",
+        "country_en": "Bhutan",
+        "iso2": "BT"
+    },
+    "131": {
+        "country_zh": "墨西哥",
+        "country_en": "Mexico",
+        "iso2": "MX"
+    },
+    "2": {
+        "country_zh": "阿富汗",
+        "country_en": "Afghanistan",
+        "iso2": "AF"
+    },
+    "16": {
+        "country_zh": "孟加拉国",
+        "country_en": "Bangladesh",
+        "iso2": "BD"
+    },
+    "80": {
+        "country_zh": "希腊",
+        "country_en": "Greece",
+        "iso2": "GR"
+    },
+    "217": {
+        "country_zh": "乌兹别克斯坦",
+        "country_en": "Uzbekistan",
+        "iso2": "UZ"
+    },
+    "145": {
+        "country_zh": "新喀里多尼亚",
+        "country_en": "New Caledonia",
+        "iso2": "NC"
+    },
+    "275": {
+        "country_zh": "皮特凯恩群岛",
+        "country_en": "Pitcairn Islands",
+        "iso2": "PN"
+    },
+    "52": {
+        "country_zh": "古巴",
+        "country_en": "Cuba",
+        "iso2": "CU"
+    },
+    "30": {
+        "country_zh": "保加利亚",
+        "country_en": "Bulgaria",
+        "iso2": "BG"
+    },
+    "578445": {
+        "country_zh": "科特迪瓦",
+        "country_en": "Cote D'Ivoire",
+        "iso2": "CI"
+    },
+    "96": {
+        "country_zh": "印度尼西亚",
+        "country_en": "Indonesia",
+        "iso2": "ID"
+    },
+    "181": {
+        "country_zh": "斯洛伐克",
+        "country_en": "Slovakia",
+        "iso2": "SK"
+    },
+    "296": {
+        "country_zh": "东萨摩亚/美属萨摩亚",
+        "country_en": "American Samoa",
+        "iso2": "AS"
+    },
+    "465": {
+        "country_zh": "厄立特里亚",
+        "country_en": "Eritrea",
+        "iso2": "ER"
+    },
+    "113": {
+        "country_zh": "黎巴嫩",
+        "country_en": "Lebanon",
+        "iso2": "LB"
+    },
+    "548146": {
+        "country_zh": "科索沃",
+        "country_en": "Kosovo",
+        "iso2": "XK"
+    },
+    "137": {
+        "country_zh": "蒙特塞拉特",
+        "country_en": "Montserrat",
+        "iso2": "MS"
+    },
+    "202": {
+        "country_zh": "托克劳群岛",
+        "country_en": "Tokelau",
+        "iso2": "TK"
+    },
+    "68": {
+        "country_zh": "芬兰",
+        "country_en": "Finland",
+        "iso2": "FI"
+    },
+    "19": {
+        "country_zh": "伯利兹",
+        "country_en": "Belize",
+        "iso2": "BZ"
+    },
+    "215": {
+        "country_zh": "乌拉圭",
+        "country_en": "Uruguay",
+        "iso2": "UY"
+    },
+    "207": {
+        "country_zh": "土库曼斯坦",
+        "country_en": "Turkmenistan",
+        "iso2": "TM"
+    },
+    "210": {
+        "country_zh": "乌干达",
+        "country_en": "Uganda",
+        "iso2": "UG"
+    },
+    "110": {
+        "country_zh": "吉尔吉斯斯坦",
+        "country_en": "Kyrgyzstan",
+        "iso2": "KG"
+    },
+    "29": {
+        "country_zh": "文莱",
+        "country_en": "Brunei",
+        "iso2": "BN"
+    },
+    "195": {
+        "country_zh": "瑞士",
+        "country_en": "Switzerland",
+        "iso2": "CH"
+    },
+    "37": {
+        "country_zh": "加拿大",
+        "country_en": "Canada",
+        "iso2": "CA"
+    },
+    "32": {
+        "country_zh": "缅甸",
+        "country_en": "Burma",
+        "iso2": "MM"
+    },
+    "10": {
+        "country_zh": "阿鲁巴",
+        "country_en": "Aruba",
+        "iso2": "AW"
+    },
+    "278": {
+        "country_zh": "塞尔维亚",
+        "country_en": "Serbia",
+        "iso2": "RS"
+    },
+    "123": {
+        "country_zh": "马拉维",
+        "country_en": "Malawi",
+        "iso2": "MW"
+    },
+    "24": {
+        "country_zh": "波黑",
+        "country_en": "Bosnia - Herzegovina",
+        "iso2": "BA"
+    },
+    "315": {
+        "country_zh": "瓦努阿图",
+        "country_en": "Vanuatu",
+        "iso2": "VU"
+    },
+    "107": {
+        "country_zh": "肯尼亚",
+        "country_en": "Kenya",
+        "iso2": "KE"
+    },
+    "143": {
+        "country_zh": "荷兰",
+        "country_en": "Netherlands",
+        "iso2": "NL"
+    },
+    "197": {
+        "country_zh": "塔吉克斯坦",
+        "country_en": "Tajikistan",
+        "iso2": "TJ"
+    },
+    "44": {
+        "country_zh": "圣诞岛",
+        "country_en": "Christmas Island",
+        "iso2": "CX"
+    },
+    "100": {
+        "country_zh": "以色列",
+        "country_en": "Israel",
+        "iso2": "IL"
+    },
+    "62": {
+        "country_zh": "萨尔瓦多",
+        "country_en": "El Salvador",
+        "iso2": "SV"
+    },
+    "130": {
+        "country_zh": "毛里求斯",
+        "country_en": "Mauritius",
+        "iso2": "MU"
+    },
+    "466": {
+        "country_zh": "法罗群岛",
+        "country_en": "Faroe Islands",
+        "iso2": "FO"
+    },
+    "216": {
+        "country_zh": "前苏联",
+        "country_en": "USSR(formerly)"
+    },
+    "227": {
+        "country_zh": "扎伊尔",
+        "country_en": "Zaire",
+        "iso2": "CD"
+    },
+    "39": {
+        "country_zh": "开曼群岛",
+        "country_en": "Cayman Islands",
+        "iso2": "KY"
+    },
+    "167": {
+        "country_zh": "葡萄牙",
+        "country_en": "Portugal",
+        "iso2": "PT"
+    },
+    "15": {
+        "country_zh": "巴林",
+        "country_en": "Bahrain",
+        "iso2": "BH"
+    },
+    "46": {
+        "country_zh": "哥伦比亚",
+        "country_en": "Colombia",
+        "iso2": "CO"
+    },
+    "126": {
+        "country_zh": "马里",
+        "country_en": "Mali",
+        "iso2": "ML"
+    },
+    "40": {
+        "country_zh": "中非共和国",
+        "country_en": "Central African",
+        "iso2": "CF"
+    },
+    "554226": {
+        "country_zh": "特克斯和凯科斯群岛",
+        "country_en": "Turks and Caicos Islands",
+        "iso2": "TC"
+    },
+    "84": {
+        "country_zh": "关岛",
+        "country_en": "Guam",
+        "iso2": "GU"
+    },
+    "42": {
+        "country_zh": "智利",
+        "country_en": "Chile",
+        "iso2": "CL"
+    },
+    "49": {
+        "country_zh": "库克群岛",
+        "country_en": "Cook Is.",
+        "iso2": "CK"
+    },
+    "90": {
+        "country_zh": "中国香港",
+        "country_en": "Hong Kong(China)",
+        "iso2": "HK"
+    },
+    "142": {
+        "country_zh": "尼泊尔",
+        "country_en": "Nepal",
+        "iso2": "NP"
+    },
+    "86": {
+        "country_zh": "几内亚",
+        "country_en": "Guinea",
+        "iso2": "GN"
+    },
+    "400": {
+        "country_zh": "马提尼克岛",
+        "country_en": "Martinique",
+        "iso2": "MQ"
+    },
+    "480": {
+        "country_zh": "瓦利斯和富图纳群岛",
+        "country_en": "Wallis And Futuna Islands",
+        "iso2": "WF"
+    },
+    "53": {
+        "country_zh": "塞浦路斯",
+        "country_en": "Cyprus",
+        "iso2": "CY"
+    },
+    "302": {
+        "country_zh": "英属印度洋领地",
+        "country_en": "British Indian Ocean Territory",
+        "iso2": "IO"
+    },
+    "603": {
+        "country_zh": "马恩岛",
+        "country_en": "Isle of man",
+        "iso2": "IM"
+    },
+    "188": {
+        "country_zh": "斯里兰卡",
+        "country_en": "Sri Lanka",
+        "iso2": "LK"
+    },
+    "117": {
+        "country_zh": "列支敦士登",
+        "country_en": "Liechtenstein",
+        "iso2": "LI"
+    },
+    "551538": {
+        "country_zh": "圣卢西亚",
+        "country_en": "Saint Lucia",
+        "iso2": "LC"
+    },
+    "146": {
+        "country_zh": "新西兰",
+        "country_en": "New Zealand",
+        "iso2": "NZ"
+    },
+    "9": {
+        "country_zh": "亚美尼亚",
+        "country_en": "Armenia",
+        "iso2": "AM"
+    },
+    "122": {
+        "country_zh": "马达加斯加",
+        "country_en": "Madagascar",
+        "iso2": "MG"
+    },
+    "55": {
+        "country_zh": "朝鲜",
+        "country_en": "D.P.R.Korea",
+        "iso2": "KP"
+    },
+    "185": {
+        "country_zh": "南非",
+        "country_en": "South Africa",
+        "iso2": "ZA"
+    },
+    "161": {
+        "country_zh": "巴布亚新几内亚",
+        "country_en": "Papua New Guinea",
+        "iso2": "PG"
+    },
+    "134": {
+        "country_zh": "摩尔多瓦",
+        "country_en": "Moldova",
+        "iso2": "MD"
+    },
+    "170": {
+        "country_zh": "罗马尼亚",
+        "country_en": "Romania",
+        "iso2": "RO"
+    },
+    "92": {
+        "country_zh": "匈牙利",
+        "country_en": "Hungary",
+        "iso2": "HU"
+    },
+    "35": {
+        "country_zh": "柬埔寨",
+        "country_en": "Cambodia",
+        "iso2": "KH"
+    },
+    "141": {
+        "country_zh": "瑙鲁",
+        "country_en": "Nauru",
+        "iso2": "NR"
+    },
+    "168": {
+        "country_zh": "波多黎各",
+        "country_en": "Puerto Rico",
+        "iso2": "PR"
+    },
+    "156": {
+        "country_zh": "巴基斯坦",
+        "country_en": "Pakistan",
+        "iso2": "PK"
+    },
+    "27": {
+        "country_zh": "巴西",
+        "country_en": "Brazil",
+        "iso2": "BR"
+    },
+    "47": {
+        "country_zh": "科摩罗",
+        "country_en": "Comoros",
+        "iso2": "KM"
+    },
+    "226": {
+        "country_zh": "南斯拉夫",
+        "country_en": "Yugoslavia"
+    },
+    "206": {
+        "country_zh": "土耳其",
+        "country_en": "Turkey",
+        "iso2": "TR"
+    },
+    "186": {
+        "country_zh": "西班牙",
+        "country_en": "Spain",
+        "iso2": "ES"
+    },
+    "219": {
+        "country_zh": "委内瑞拉",
+        "country_en": "Venezuela",
+        "iso2": "VE"
+    },
+    "63": {
+        "country_zh": "赤道几内亚",
+        "country_en": "Equatorial Guinea",
+        "iso2": "GQ"
+    },
+    "6": {
+        "country_zh": "安哥拉",
+        "country_en": "Angola",
+        "iso2": "AO"
+    },
+    "939493": {
+        "country_zh": "诺福克岛",
+        "country_en": "Norfolk Island",
+        "iso2": "NF"
+    },
+    "65": {
+        "country_zh": "埃塞俄比亚",
+        "country_en": "Ethiopia",
+        "iso2": "ET"
+    },
+    "93": {
+        "country_zh": "冰岛",
+        "country_en": "Iceland",
+        "iso2": "IS"
+    },
+    "222": {
+        "country_zh": "英属维尔京群岛",
+        "country_en": "British Virgin Islands",
+        "iso2": "VG"
+    },
+    "109": {
+        "country_zh": "科威特",
+        "country_en": "Kuwait",
+        "iso2": "KW"
+    },
+    "57": {
+        "country_zh": "吉布提",
+        "country_en": "Djibouti",
+        "iso2": "DJ"
+    },
+    "550": {
+        "country_zh": "欧盟",
+        "country_en": "european union"
+    },
+    "74": {
+        "country_zh": "冈比亚",
+        "country_en": "Gambia",
+        "iso2": "GM"
+    },
+    "36": {
+        "country_zh": "喀麦隆",
+        "country_en": "Cameroon",
+        "iso2": "CM"
+    },
+    "38": {
+        "country_zh": "佛得角",
+        "country_en": "The Republic of Cabo Verde",
+        "iso2": "CV"
+    },
+    "112": {
+        "country_zh": "拉脱维亚",
+        "country_en": "Latvia",
+        "iso2": "LV"
+    },
+    "106": {
+        "country_zh": "哈萨克斯坦",
+        "country_en": "Kazakhstan",
+        "iso2": "KZ"
+    },
+    "72": {
+        "country_zh": "法属南部领地",
+        "country_en": "French Southern Territoties",
+        "iso2": "TF"
+    },
+    "54": {
+        "country_zh": "捷克共和国",
+        "country_en": "Czech Republic",
+        "iso2": "CZ"
+    },
+    "121": {
+        "country_zh": "中国澳门",
+        "country_en": "Macao(China)",
+        "iso2": "MO"
+    },
+    "48": {
+        "country_zh": "刚果（金）",
+        "country_en": "The Democratic Republic of the Congo",
+        "iso2": "CD"
+    },
+    "5670871": {
+        "country_zh": "黑山共和国",
+        "country_en": "Republic of Montenegro",
+        "iso2": "ME"
+    },
+    "427": {
+        "country_zh": "留尼汪岛",
+        "country_en": "Reunion",
+        "iso2": "RE"
+    },
+    "25": {
+        "country_zh": "博茨瓦纳",
+        "country_en": "Botswana",
+        "iso2": "BW"
+    },
+    "10980628": {
+        "country_zh": "阿拉伯联盟",
+        "country_en": "Arab League"
+    },
+    "229": {
+        "country_zh": "津巴布韦",
+        "country_en": "Zimbabwe",
+        "iso2": "ZW"
+    },
+    "485": {
+        "country_zh": "福克兰群岛",
+        "country_en": "Falkland Islands",
+        "iso2": "FK"
+    },
+    "178": {
+        "country_zh": "塞舌尔",
+        "country_en": "Seychelles",
+        "iso2": "SC"
+    },
+    "114": {
+        "country_zh": "莱索托",
+        "country_en": "Lesotho",
+        "iso2": "LS"
+    },
+    "61": {
+        "country_zh": "埃及",
+        "country_en": "Egypt",
+        "iso2": "EG"
+    },
+    "128": {
+        "country_zh": "马绍尔群岛",
+        "country_en": "Marshall Islands",
+        "iso2": "MH"
+    },
+    "99": {
+        "country_zh": "爱尔兰",
+        "country_en": "Ireland",
+        "iso2": "IE"
+    },
+    "89": {
+        "country_zh": "洪都拉斯",
+        "country_en": "Honduras",
+        "iso2": "HN"
+    },
+    "221": {
+        "country_zh": "美属维尔京群岛",
+        "country_en": "Virgin Islands (U.S.)",
+        "iso2": "VI"
+    },
+    "192": {
+        "country_zh": "苏里南",
+        "country_en": "Surinam",
+        "iso2": "SR"
+    },
+    "125": {
+        "country_zh": "马尔代夫",
+        "country_en": "Maldives",
+        "iso2": "MV"
+    },
+    "76": {
+        "country_zh": "德国",
+        "country_en": "Germany",
+        "iso2": "DE"
+    },
+    "158": {
+        "country_zh": "帕劳",
+        "country_en": "Palau",
+        "iso2": "PW"
+    },
+    "78": {
+        "country_zh": "直布罗陀",
+        "country_en": "Gibraltar",
+        "iso2": "GI"
+    },
+    "88": {
+        "country_zh": "海地",
+        "country_en": "Haiti",
+        "iso2": "HT"
+    },
+    "164": {
+        "country_zh": "菲律宾",
+        "country_en": "Philippines",
+        "iso2": "PH"
+    },
+    "98": {
+        "country_zh": "伊拉克",
+        "country_en": "Iraq",
+        "iso2": "IQ"
+    },
+    "159": {
+        "country_zh": "巴勒斯坦",
+        "country_en": "Palestine",
+        "iso2": "PS"
+    },
+    "73": {
+        "country_zh": "加蓬",
+        "country_en": "Gabon",
+        "iso2": "GA"
+    },
+    "104": {
+        "country_zh": "约旦",
+        "country_en": "Jordan",
+        "iso2": "JO"
+    },
+    "127": {
+        "country_zh": "马耳他",
+        "country_en": "Malta",
+        "iso2": "MT"
+    },
+    "179": {
+        "country_zh": "塞拉利昂",
+        "country_en": "Sierra Leone",
+        "iso2": "SL"
+    },
+    "183": {
+        "country_zh": "所罗门群岛",
+        "country_en": "Solomon Islands",
+        "iso2": "SB"
+    },
+    "194": {
+        "country_zh": "瑞典",
+        "country_en": "Sweden",
+        "iso2": "SE"
+    },
+    "34": {
+        "country_zh": "白俄罗斯",
+        "country_en": "Belarus",
+        "iso2": "BY"
+    },
+    "101": {
+        "country_zh": "意大利",
+        "country_en": "Italy",
+        "iso2": "IT"
+    },
+    "20": {
+        "country_zh": "贝宁",
+        "country_en": "Benin",
+        "iso2": "BJ"
+    },
+    "51": {
+        "country_zh": "克罗地亚",
+        "country_en": "Croatia",
+        "iso2": "HR"
+    },
+    "41": {
+        "country_zh": "乍得",
+        "country_en": "Chad",
+        "iso2": "TD"
+    },
+    "64": {
+        "country_zh": "爱沙尼亚",
+        "country_en": "Estonia",
+        "iso2": "EE"
+    },
+    "212": {
+        "country_zh": "阿联酋",
+        "country_en": "United Arab Emirates",
+        "iso2": "AE"
+    },
+    "59": {
+        "country_zh": "东帝汶",
+        "country_en": "East Timor",
+        "iso2": "TL"
+    },
+    "160": {
+        "country_zh": "巴拿马",
+        "country_en": "Panama",
+        "iso2": "PA"
+    },
+    "111": {
+        "country_zh": "老挝",
+        "country_en": "Laos",
+        "iso2": "LA"
+    },
+    "383": {
+        "country_zh": "北马里亚纳群岛",
+        "country_en": "Northern Mariana Islands",
+        "iso2": "MP"
+    },
+    "85": {
+        "country_zh": "危地马拉",
+        "country_en": "Guatemala",
+        "iso2": "GT"
+    },
+    "129": {
+        "country_zh": "毛里塔尼亚",
+        "country_en": "Mauritania",
+        "iso2": "MR"
+    },
+    "7283469": {
+        "country_zh": "圣文森特和格林纳丁斯",
+        "country_en": "Saint Vincent And The Grenadines",
+        "iso2": "VC"
+    },
+    "191": {
+        "country_zh": "苏丹",
+        "country_en": "Sudan",
+        "iso2": "SD"
+    },
+    "162": {
+        "country_zh": "巴拉圭",
+        "country_en": "Paraguay",
+        "iso2": "PY"
+    },
+    "94": {
+        "country_zh": "印度",
+        "country_en": "India",
+        "iso2": "IN"
+    },
+    "148": {
+        "country_zh": "尼日尔",
+        "country_en": "Niger",
+        "iso2": "NE"
+    },
+    "115": {
+        "country_zh": "利比里亚",
+        "country_en": "Liberia",
+        "iso2": "LR"
+    },
+    "69": {
+        "country_zh": "法国",
+        "country_en": "France",
+        "iso2": "FR"
+    },
+    "163": {
+        "country_zh": "秘鲁",
+        "country_en": "Peru",
+        "iso2": "PE"
+    },
+    "182": {
+        "country_zh": "斯洛文尼亚",
+        "country_en": "Slovenia",
+        "iso2": "SI"
+    },
+    "153": {
+        "country_zh": "挪威",
+        "country_en": "Norway",
+        "iso2": "NO"
+    },
+    "18": {
+        "country_zh": "比利时",
+        "country_en": "Belgium",
+        "iso2": "BE"
+    },
+    "199": {
+        "country_zh": "坦桑尼亚",
+        "country_en": "Tanzania",
+        "iso2": "TZ"
+    },
+    "173": {
+        "country_zh": "卢旺达",
+        "country_en": "Rwanda",
+        "iso2": "RW"
+    },
+    "180": {
+        "country_zh": "新加坡",
+        "country_en": "Singapore",
+        "iso2": "SG"
+    },
+    "77": {
+        "country_zh": "加纳",
+        "country_en": "Ghana",
+        "iso2": "GH"
+    },
+    "213": {
+        "country_zh": "英国",
+        "country_en": "United Kingdom",
+        "iso2": "GB"
+    },
+    "81": {
+        "country_zh": "格陵兰",
+        "country_en": "Greenland",
+        "iso2": "GL"
+    },
+    "201": {
+        "country_zh": "多哥",
+        "country_en": "Togo",
+        "iso2": "TG"
+    },
+    "97": {
+        "country_zh": "伊朗",
+        "country_en": "Iran",
+        "iso2": "IR"
+    },
+    "14": {
+        "country_zh": "巴哈马",
+        "country_en": "Bahamas",
+        "iso2": "BS"
+    },
+    "60": {
+        "country_zh": "厄瓜多尔",
+        "country_en": "Ecuador",
+        "iso2": "EC"
+    },
+    "13": {
+        "country_zh": "阿塞拜疆",
+        "country_en": "Azerbaijan",
+        "iso2": "AZ"
+    },
+    "149": {
+        "country_zh": "尼日利亚",
+        "country_en": "Nigeria",
+        "iso2": "NG"
+    },
+    "177": {
+        "country_zh": "塞内加尔",
+        "country_en": "Senegal",
+        "iso2": "SN"
+    },
+    "75": {
+        "country_zh": "格鲁吉亚",
+        "country_en": "Georgia",
+        "iso2": "GE"
+    },
+    "102": {
+        "country_zh": "牙买加",
+        "country_en": "Jamaica",
+        "iso2": "JM"
+    },
+    "50": {
+        "country_zh": "哥斯达黎加",
+        "country_en": "Costa Rica",
+        "iso2": "CR"
+    },
+    "209": {
+        "country_zh": "图瓦卢",
+        "country_en": "Tuvalu",
+        "iso2": "TV"
+    },
+    "200": {
+        "country_zh": "泰国",
+        "country_en": "Thailand",
+        "iso2": "TH"
+    },
+    "82": {
+        "country_zh": "格林纳达",
+        "country_en": "Grenada",
+        "iso2": "GD"
+    },
+    "132": {
+        "country_zh": "密克罗尼西亚",
+        "country_en": "Micronesia",
+        "iso2": "FM"
+    },
+    "992793": {
+        "country_zh": "安圭拉",
+        "country_en": "Anguilla",
+        "iso2": "AI"
+    },
+    "140": {
+        "country_zh": "纳米比亚",
+        "country_en": "Namibia",
+        "iso2": "NA"
+    },
+    "150": {
+        "country_zh": "纽埃",
+        "country_en": "Niue",
+        "iso2": "NU"
+    },
+    "169": {
+        "country_zh": "卡塔尔",
+        "country_en": "Qatar",
+        "iso2": "QA"
+    },
+    "193": {
+        "country_zh": "斯威士兰",
+        "country_en": "Swaziland",
+        "iso2": "SZ"
+    },
+    "21": {
+        "country_zh": "百慕大",
+        "country_en": "Bermuda",
+        "iso2": "BM"
+    },
+    "105": {
+        "country_zh": "韩国",
+        "country_en": "Korea",
+        "iso2": "KR"
+    },
+    "184": {
+        "country_zh": "索马里",
+        "country_en": "Somalia",
+        "iso2": "SO"
+    },
+    "139": {
+        "country_zh": "莫桑比克",
+        "country_en": "Mozambique",
+        "iso2": "MZ"
+    },
+    "103": {
+        "country_zh": "日本",
+        "country_en": "Japan",
+        "iso2": "JP"
+    },
+    "56": {
+        "country_zh": "丹麦",
+        "country_en": "Denmark",
+        "iso2": "DK"
+    },
+    "147": {
+        "country_zh": "尼加拉瓜",
+        "country_en": "Nicaragua",
+        "iso2": "NI"
+    },
+    "176": {
+        "country_zh": "沙特阿拉伯",
+        "country_en": "Saudi Arabia",
+        "iso2": "SA"
+    },
+    "33": {
+        "country_zh": "布隆迪",
+        "country_en": "Burundi",
+        "iso2": "BI"
+    },
+    "983620": {
+        "country_zh": "圣多美和普林西比",
+        "country_en": "Sao Tome and Principe",
+        "iso2": "ST"
+    },
+    "135": {
+        "country_zh": "摩纳哥",
+        "country_en": "Monaco",
+        "iso2": "MC"
+    },
+    "220": {
+        "country_zh": "越南",
+        "country_en": "Vietnam",
+        "iso2": "VN"
+    },
+    "70": {
+        "country_zh": "法属圭亚那",
+        "country_en": "French Guiana",
+        "iso2": "GF"
+    },
+    "17": {
+        "country_zh": "巴巴多斯",
+        "country_en": "Barbados",
+        "iso2": "BB"
+    },
+    "166": {
+        "country_zh": "波兰",
+        "country_en": "Poland",
+        "iso2": "PL"
+    },
+    "8": {
+        "country_zh": "阿根廷",
+        "country_en": "Argentina",
+        "iso2": "AR"
+    },
+    "58": {
+        "country_zh": "多米尼加",
+        "country_en": "The Dominican Rep.",
+        "iso2": "DO"
+    },
+    "198": {
+        "country_zh": "中国台湾",
+        "country_en": "Taiwan(China)",
+        "iso2": "TW"
+    },
+    "307": {
+        "country_zh": "马约特岛",
+        "country_en": "Mayotte",
+        "iso2": "YT"
+    },
+    "203": {
+        "country_zh": "汤加",
+        "country_en": "Tonga",
+        "iso2": "TO"
+    },
+    "10980625": {
+        "country_zh": "欧亚经济联盟",
+        "country_en": "Eurasian Economic Union"
+    },
+    "228": {
+        "country_zh": "赞比亚",
+        "country_en": "Zambia",
+        "iso2": "ZM"
+    }
+}

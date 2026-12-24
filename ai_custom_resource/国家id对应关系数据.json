@@ -1,0 +1,1192 @@
+[
+    {
+        "name": "布基纳法索",
+        "enName": "Burkina Faso",
+        "country_id": "31"
+    },
+    {
+        "name": "多米尼克",
+        "enName": "Dominica",
+        "country_id": "10634564"
+    },
+    {
+        "name": "南苏丹",
+        "enName": "South Sudan",
+        "country_id": "10980617"
+    },
+    {
+        "name": "刚果（布）",
+        "enName": "The Republic of Congo",
+        "country_id": "10634552"
+    },
+    {
+        "name": "几内亚比绍",
+        "enName": "Guinea-Bissau",
+        "country_id": "10980086"
+    },
+    {
+        "name": "圣马力诺",
+        "enName": "San Marino",
+        "country_id": "174"
+    },
+    {
+        "name": "奥地利",
+        "enName": "Austria",
+        "country_id": "12"
+    },
+    {
+        "name": "安提瓜和巴布达",
+        "enName": "Antigua and Barbuda",
+        "country_id": "154"
+    },
+    {
+        "name": "基里巴斯",
+        "enName": "Kiribati",
+        "country_id": "108"
+    },
+    {
+        "name": "俄罗斯联邦",
+        "enName": "Russia",
+        "country_id": "171"
+    },
+    {
+        "name": "玻利维亚",
+        "enName": "Bolivia",
+        "country_id": "23"
+    },
+    {
+        "name": "利比亚",
+        "enName": "Libya",
+        "country_id": "116"
+    },
+    {
+        "name": "法属波利尼西亚",
+        "enName": "French Polynesia",
+        "country_id": "511"
+    },
+    {
+        "name": "圭亚那",
+        "enName": "Guyana",
+        "country_id": "87"
+    },
+    {
+        "name": "突尼斯",
+        "enName": "Tunisia",
+        "country_id": "205"
+    },
+    {
+        "name": "圣基茨和尼维斯",
+        "enName": "Saint Kitts and Nevis",
+        "country_id": "551521"
+    },
+    {
+        "name": "美国",
+        "enName": "United States",
+        "country_id": "214"
+    },
+    {
+        "name": "阿尔及利亚",
+        "enName": "Algeria",
+        "country_id": "4"
+    },
+    {
+        "name": "斐济",
+        "enName": "Fiji",
+        "country_id": "67"
+    },
+    {
+        "name": "叙利亚",
+        "enName": "Syria",
+        "country_id": "196"
+    },
+    {
+        "name": "阿尔巴尼亚",
+        "enName": "Albania",
+        "country_id": "3"
+    },
+    {
+        "name": "马其顿",
+        "enName": "Macedonia",
+        "country_id": "576261"
+    },
+    {
+        "name": "中国",
+        "enName": "China",
+        "country_id": "43"
+    },
+    {
+        "name": "西撒哈拉",
+        "enName": "Western Sahara",
+        "country_id": "224"
+    },
+    {
+        "name": "安道尔",
+        "enName": "Andorra",
+        "country_id": "5"
+    },
+    {
+        "name": "马来西亚",
+        "enName": "Malaysia",
+        "country_id": "124"
+    },
+    {
+        "name": "乌克兰",
+        "enName": "Ukraine",
+        "country_id": "211"
+    },
+    {
+        "name": "卢森堡",
+        "enName": "Luxembourg",
+        "country_id": "119"
+    },
+    {
+        "name": "瓜德罗普",
+        "enName": "Guadeloupe",
+        "country_id": "83"
+    },
+    {
+        "name": "立陶宛",
+        "enName": "Lithuania",
+        "country_id": "118"
+    },
+    {
+        "name": "特立尼达和多巴哥",
+        "enName": "Trinidad and Tobago",
+        "country_id": "204"
+    },
+    {
+        "name": "也门",
+        "enName": "Yemen",
+        "country_id": "225"
+    },
+    {
+        "name": "阿曼",
+        "enName": "Oman",
+        "country_id": "155"
+    },
+    {
+        "name": "摩洛哥",
+        "enName": "Morocco",
+        "country_id": "138"
+    },
+    {
+        "name": "澳大利亚",
+        "enName": "Australia",
+        "country_id": "11"
+    },
+    {
+        "name": "蒙古",
+        "enName": "Mongolia",
+        "country_id": "136"
+    },
+    {
+        "name": "梵蒂冈",
+        "enName": "Vatican City",
+        "country_id": "218"
+    },
+    {
+        "name": "不丹",
+        "enName": "Bhutan",
+        "country_id": "22"
+    },
+    {
+        "name": "墨西哥",
+        "enName": "Mexico",
+        "country_id": "131"
+    },
+    {
+        "name": "阿富汗",
+        "enName": "Afghanistan",
+        "country_id": "2"
+    },
+    {
+        "name": "孟加拉国",
+        "enName": "Bangladesh",
+        "country_id": "16"
+    },
+    {
+        "name": "希腊",
+        "enName": "Greece",
+        "country_id": "80"
+    },
+    {
+        "name": "乌兹别克斯坦",
+        "enName": "Uzbekistan",
+        "country_id": "217"
+    },
+    {
+        "name": "新喀里多尼亚",
+        "enName": "New Caledonia",
+        "country_id": "145"
+    },
+    {
+        "name": "皮特凯恩群岛",
+        "enName": "Pitcairn Islands",
+        "country_id": "275"
+    },
+    {
+        "name": "古巴",
+        "enName": "Cuba",
+        "country_id": "52"
+    },
+    {
+        "name": "保加利亚",
+        "enName": "Bulgaria",
+        "country_id": "30"
+    },
+    {
+        "name": "科特迪瓦",
+        "enName": "Cote D'Ivoire",
+        "country_id": "578445"
+    },
+    {
+        "name": "印度尼西亚",
+        "enName": "Indonesia",
+        "country_id": "96"
+    },
+    {
+        "name": "斯洛伐克",
+        "enName": "Slovakia",
+        "country_id": "181"
+    },
+    {
+        "name": "东萨摩亚/美属萨摩亚",
+        "enName": "American Samoa",
+        "country_id": "296"
+    },
+    {
+        "name": "厄立特里亚",
+        "enName": "Eritrea",
+        "country_id": "465"
+    },
+    {
+        "name": "黎巴嫩",
+        "enName": "Lebanon",
+        "country_id": "113"
+    },
+    {
+        "name": "科索沃",
+        "enName": "Kosovo",
+        "country_id": "548146"
+    },
+    {
+        "name": "蒙特塞拉特",
+        "enName": "Montserrat",
+        "country_id": "137"
+    },
+    {
+        "name": "托克劳群岛",
+        "enName": "Tokelau",
+        "country_id": "202"
+    },
+    {
+        "name": "芬兰",
+        "enName": "Finland",
+        "country_id": "68"
+    },
+    {
+        "name": "伯利兹",
+        "enName": "Belize",
+        "country_id": "19"
+    },
+    {
+        "name": "乌拉圭",
+        "enName": "Uruguay",
+        "country_id": "215"
+    },
+    {
+        "name": "土库曼斯坦",
+        "enName": "Turkmenistan",
+        "country_id": "207"
+    },
+    {
+        "name": "乌干达",
+        "enName": "Uganda",
+        "country_id": "210"
+    },
+    {
+        "name": "吉尔吉斯斯坦",
+        "enName": "Kyrgyzstan",
+        "country_id": "110"
+    },
+    {
+        "name": "文莱",
+        "enName": "Brunei",
+        "country_id": "29"
+    },
+    {
+        "name": "瑞士",
+        "enName": "Switzerland",
+        "country_id": "195"
+    },
+    {
+        "name": "加拿大",
+        "enName": "Canada",
+        "country_id": "37"
+    },
+    {
+        "name": "缅甸",
+        "enName": "Burma",
+        "country_id": "32"
+    },
+    {
+        "name": "阿鲁巴",
+        "enName": "Aruba",
+        "country_id": "10"
+    },
+    {
+        "name": "塞尔维亚",
+        "enName": "Serbia",
+        "country_id": "278"
+    },
+    {
+        "name": "马拉维",
+        "enName": "Malawi",
+        "country_id": "123"
+    },
+    {
+        "name": "波黑",
+        "enName": "Bosnia - Herzegovina",
+        "country_id": "24"
+    },
+    {
+        "name": "瓦努阿图",
+        "enName": "Vanuatu",
+        "country_id": "315"
+    },
+    {
+        "name": "肯尼亚",
+        "enName": "Kenya",
+        "country_id": "107"
+    },
+    {
+        "name": "荷兰",
+        "enName": "Netherlands",
+        "country_id": "143"
+    },
+    {
+        "name": "塔吉克斯坦",
+        "enName": "Tajikistan",
+        "country_id": "197"
+    },
+    {
+        "name": "圣诞岛",
+        "enName": "Christmas Island",
+        "country_id": "44"
+    },
+    {
+        "name": "以色列",
+        "enName": "Israel",
+        "country_id": "100"
+    },
+    {
+        "name": "萨尔瓦多",
+        "enName": "El Salvador",
+        "country_id": "62"
+    },
+    {
+        "name": "毛里求斯",
+        "enName": "Mauritius",
+        "country_id": "130"
+    },
+    {
+        "name": "法罗群岛",
+        "enName": "Faroe Islands",
+        "country_id": "466"
+    },
+    {
+        "name": "前苏联",
+        "enName": "USSR(formerly)",
+        "country_id": "216"
+    },
+    {
+        "name": "扎伊尔",
+        "enName": "Zaire",
+        "country_id": "227"
+    },
+    {
+        "name": "开曼群岛",
+        "enName": "Cayman Islands",
+        "country_id": "39"
+    },
+    {
+        "name": "葡萄牙",
+        "enName": "Portugal",
+        "country_id": "167"
+    },
+    {
+        "name": "巴林",
+        "enName": "Bahrain",
+        "country_id": "15"
+    },
+    {
+        "name": "哥伦比亚",
+        "enName": "Colombia",
+        "country_id": "46"
+    },
+    {
+        "name": "马里",
+        "enName": "Mali",
+        "country_id": "126"
+    },
+    {
+        "name": "中非共和国",
+        "enName": "Central African",
+        "country_id": "40"
+    },
+    {
+        "name": "特克斯和凯科斯群岛",
+        "enName": "Turks and Caicos Islands",
+        "country_id": "554226"
+    },
+    {
+        "name": "关岛",
+        "enName": "Guam",
+        "country_id": "84"
+    },
+    {
+        "name": "智利",
+        "enName": "Chile",
+        "country_id": "42"
+    },
+    {
+        "name": "库克群岛",
+        "enName": "Cook Is.",
+        "country_id": "49"
+    },
+    {
+        "name": "中国香港",
+        "enName": "Hong Kong(China)",
+        "country_id": "90"
+    },
+    {
+        "name": "尼泊尔",
+        "enName": "Nepal",
+        "country_id": "142"
+    },
+    {
+        "name": "几内亚",
+        "enName": "Guinea",
+        "country_id": "86"
+    },
+    {
+        "name": "马提尼克岛",
+        "enName": "Martinique",
+        "country_id": "400"
+    },
+    {
+        "name": "瓦利斯和富图纳群岛",
+        "enName": "Wallis And Futuna Islands",
+        "country_id": "480"
+    },
+    {
+        "name": "塞浦路斯",
+        "enName": "Cyprus",
+        "country_id": "53"
+    },
+    {
+        "name": "英属印度洋领地",
+        "enName": "British Indian Ocean Territory",
+        "country_id": "302"
+    },
+    {
+        "name": "马恩岛",
+        "enName": "Isle of man",
+        "country_id": "603"
+    },
+    {
+        "name": "斯里兰卡",
+        "enName": "Sri Lanka",
+        "country_id": "188"
+    },
+    {
+        "name": "列支敦士登",
+        "enName": "Liechtenstein",
+        "country_id": "117"
+    },
+    {
+        "name": "圣卢西亚",
+        "enName": "Saint Lucia",
+        "country_id": "551538"
+    },
+    {
+        "name": "新西兰",
+        "enName": "New Zealand",
+        "country_id": "146"
+    },
+    {
+        "name": "亚美尼亚",
+        "enName": "Armenia",
+        "country_id": "9"
+    },
+    {
+        "name": "马达加斯加",
+        "enName": "Madagascar",
+        "country_id": "122"
+    },
+    {
+        "name": "朝鲜",
+        "enName": "D.P.R.Korea",
+        "country_id": "55"
+    },
+    {
+        "name": "南非",
+        "enName": "South Africa",
+        "country_id": "185"
+    },
+    {
+        "name": "巴布亚新几内亚",
+        "enName": "Papua New Guinea",
+        "country_id": "161"
+    },
+    {
+        "name": "摩尔多瓦",
+        "enName": "Moldova",
+        "country_id": "134"
+    },
+    {
+        "name": "罗马尼亚",
+        "enName": "Romania",
+        "country_id": "170"
+    },
+    {
+        "name": "匈牙利",
+        "enName": "Hungary",
+        "country_id": "92"
+    },
+    {
+        "name": "柬埔寨",
+        "enName": "Cambodia",
+        "country_id": "35"
+    },
+    {
+        "name": "瑙鲁",
+        "enName": "Nauru",
+        "country_id": "141"
+    },
+    {
+        "name": "波多黎各",
+        "enName": "Puerto Rico",
+        "country_id": "168"
+    },
+    {
+        "name": "巴基斯坦",
+        "enName": "Pakistan",
+        "country_id": "156"
+    },
+    {
+        "name": "巴西",
+        "enName": "Brazil",
+        "country_id": "27"
+    },
+    {
+        "name": "科摩罗",
+        "enName": "Comoros",
+        "country_id": "47"
+    },
+    {
+        "name": "南斯拉夫",
+        "enName": "Yugoslavia",
+        "country_id": "226"
+    },
+    {
+        "name": "土耳其",
+        "enName": "Turkey",
+        "country_id": "206"
+    },
+    {
+        "name": "西班牙",
+        "enName": "Spain",
+        "country_id": "186"
+    },
+    {
+        "name": "委内瑞拉",
+        "enName": "Venezuela",
+        "country_id": "219"
+    },
+    {
+        "name": "赤道几内亚",
+        "enName": "Equatorial Guinea",
+        "country_id": "63"
+    },
+    {
+        "name": "安哥拉",
+        "enName": "Angola",
+        "country_id": "6"
+    },
+    {
+        "name": "诺福克岛",
+        "enName": "Norfolk Island",
+        "country_id": "939493"
+    },
+    {
+        "name": "埃塞俄比亚",
+        "enName": "Ethiopia",
+        "country_id": "65"
+    },
+    {
+        "name": "冰岛",
+        "enName": "Iceland",
+        "country_id": "93"
+    },
+    {
+        "name": "英属维尔京群岛",
+        "enName": "British Virgin Islands",
+        "country_id": "222"
+    },
+    {
+        "name": "科威特",
+        "enName": "Kuwait",
+        "country_id": "109"
+    },
+    {
+        "name": "吉布提",
+        "enName": "Djibouti",
+        "country_id": "57"
+    },
+    {
+        "name": "欧盟",
+        "enName": "european union",
+        "country_id": "550"
+    },
+    {
+        "name": "冈比亚",
+        "enName": "Gambia",
+        "country_id": "74"
+    },
+    {
+        "name": "喀麦隆",
+        "enName": "Cameroon",
+        "country_id": "36"
+    },
+    {
+        "name": "佛得角",
+        "enName": "The Republic of Cabo Verde",
+        "country_id": "38"
+    },
+    {
+        "name": "拉脱维亚",
+        "enName": "Latvia",
+        "country_id": "112"
+    },
+    {
+        "name": "哈萨克斯坦",
+        "enName": "Kazakhstan",
+        "country_id": "106"
+    },
+    {
+        "name": "法属南部领地",
+        "enName": "French Southern Territoties",
+        "country_id": "72"
+    },
+    {
+        "name": "捷克共和国",
+        "enName": "Czech Republic",
+        "country_id": "54"
+    },
+    {
+        "name": "中国澳门",
+        "enName": "Macao(China)",
+        "country_id": "121"
+    },
+    {
+        "name": "刚果（金）",
+        "enName": "The Democratic Republic of the Congo",
+        "country_id": "48"
+    },
+    {
+        "name": "黑山共和国",
+        "enName": "Republic of Montenegro",
+        "country_id": "5670871"
+    },
+    {
+        "name": "留尼汪岛",
+        "enName": "Reunion",
+        "country_id": "427"
+    },
+    {
+        "name": "博茨瓦纳",
+        "enName": "Botswana",
+        "country_id": "25"
+    },
+    {
+        "name": "阿拉伯联盟",
+        "enName": "Arab League",
+        "country_id": "10980628"
+    },
+    {
+        "name": "津巴布韦",
+        "enName": "Zimbabwe",
+        "country_id": "229"
+    },
+    {
+        "name": "福克兰群岛",
+        "enName": "Falkland Islands",
+        "country_id": "485"
+    },
+    {
+        "name": "塞舌尔",
+        "enName": "Seychelles",
+        "country_id": "178"
+    },
+    {
+        "name": "莱索托",
+        "enName": "Lesotho",
+        "country_id": "114"
+    },
+    {
+        "name": "埃及",
+        "enName": "Egypt",
+        "country_id": "61"
+    },
+    {
+        "name": "马绍尔群岛",
+        "enName": "Marshall Islands",
+        "country_id": "128"
+    },
+    {
+        "name": "爱尔兰",
+        "enName": "Ireland",
+        "country_id": "99"
+    },
+    {
+        "name": "洪都拉斯",
+        "enName": "Honduras",
+        "country_id": "89"
+    },
+    {
+        "name": "美属维尔京群岛",
+        "enName": "Virgin Islands (U.S.)",
+        "country_id": "221"
+    },
+    {
+        "name": "苏里南",
+        "enName": "Surinam",
+        "country_id": "192"
+    },
+    {
+        "name": "马尔代夫",
+        "enName": "Maldives",
+        "country_id": "125"
+    },
+    {
+        "name": "德国",
+        "enName": "Germany",
+        "country_id": "76"
+    },
+    {
+        "name": "帕劳",
+        "enName": "Palau",
+        "country_id": "158"
+    },
+    {
+        "name": "直布罗陀",
+        "enName": "Gibraltar",
+        "country_id": "78"
+    },
+    {
+        "name": "海地",
+        "enName": "Haiti",
+        "country_id": "88"
+    },
+    {
+        "name": "菲律宾",
+        "enName": "Philippines",
+        "country_id": "164"
+    },
+    {
+        "name": "伊拉克",
+        "enName": "Iraq",
+        "country_id": "98"
+    },
+    {
+        "name": "巴勒斯坦",
+        "enName": "Palestine",
+        "country_id": "159"
+    },
+    {
+        "name": "加蓬",
+        "enName": "Gabon",
+        "country_id": "73"
+    },
+    {
+        "name": "约旦",
+        "enName": "Jordan",
+        "country_id": "104"
+    },
+    {
+        "name": "马耳他",
+        "enName": "Malta",
+        "country_id": "127"
+    },
+    {
+        "name": "塞拉利昂",
+        "enName": "Sierra Leone",
+        "country_id": "179"
+    },
+    {
+        "name": "所罗门群岛",
+        "enName": "Solomon Islands",
+        "country_id": "183"
+    },
+    {
+        "name": "瑞典",
+        "enName": "Sweden",
+        "country_id": "194"
+    },
+    {
+        "name": "白俄罗斯",
+        "enName": "Belarus",
+        "country_id": "34"
+    },
+    {
+        "name": "意大利",
+        "enName": "Italy",
+        "country_id": "101"
+    },
+    {
+        "name": "贝宁",
+        "enName": "Benin",
+        "country_id": "20"
+    },
+    {
+        "name": "克罗地亚",
+        "enName": "Croatia",
+        "country_id": "51"
+    },
+    {
+        "name": "乍得",
+        "enName": "Chad",
+        "country_id": "41"
+    },
+    {
+        "name": "爱沙尼亚",
+        "enName": "Estonia",
+        "country_id": "64"
+    },
+    {
+        "name": "阿联酋",
+        "enName": "United Arab Emirates",
+        "country_id": "212"
+    },
+    {
+        "name": "东帝汶",
+        "enName": "East Timor",
+        "country_id": "59"
+    },
+    {
+        "name": "巴拿马",
+        "enName": "Panama",
+        "country_id": "160"
+    },
+    {
+        "name": "老挝",
+        "enName": "Laos",
+        "country_id": "111"
+    },
+    {
+        "name": "北马里亚纳群岛",
+        "enName": "Northern Mariana Islands",
+        "country_id": "383"
+    },
+    {
+        "name": "危地马拉",
+        "enName": "Guatemala",
+        "country_id": "85"
+    },
+    {
+        "name": "毛里塔尼亚",
+        "enName": "Mauritania",
+        "country_id": "129"
+    },
+    {
+        "name": "圣文森特和格林纳丁斯",
+        "enName": "Saint Vincent And The Grenadines",
+        "country_id": "7283469"
+    },
+    {
+        "name": "苏丹",
+        "enName": "Sudan",
+        "country_id": "191"
+    },
+    {
+        "name": "巴拉圭",
+        "enName": "Paraguay",
+        "country_id": "162"
+    },
+    {
+        "name": "印度",
+        "enName": "India",
+        "country_id": "94"
+    },
+    {
+        "name": "尼日尔",
+        "enName": "Niger",
+        "country_id": "148"
+    },
+    {
+        "name": "利比里亚",
+        "enName": "Liberia",
+        "country_id": "115"
+    },
+    {
+        "name": "法国",
+        "enName": "France",
+        "country_id": "69"
+    },
+    {
+        "name": "秘鲁",
+        "enName": "Peru",
+        "country_id": "163"
+    },
+    {
+        "name": "斯洛文尼亚",
+        "enName": "Slovenia",
+        "country_id": "182"
+    },
+    {
+        "name": "挪威",
+        "enName": "Norway",
+        "country_id": "153"
+    },
+    {
+        "name": "比利时",
+        "enName": "Belgium",
+        "country_id": "18"
+    },
+    {
+        "name": "坦桑尼亚",
+        "enName": "Tanzania",
+        "country_id": "199"
+    },
+    {
+        "name": "卢旺达",
+        "enName": "Rwanda",
+        "country_id": "173"
+    },
+    {
+        "name": "新加坡",
+        "enName": "Singapore",
+        "country_id": "180"
+    },
+    {
+        "name": "加纳",
+        "enName": "Ghana",
+        "country_id": "77"
+    },
+    {
+        "name": "英国",
+        "enName": "United Kingdom",
+        "country_id": "213"
+    },
+    {
+        "name": "格陵兰",
+        "enName": "Greenland",
+        "country_id": "81"
+    },
+    {
+        "name": "多哥",
+        "enName": "Togo",
+        "country_id": "201"
+    },
+    {
+        "name": "伊朗",
+        "enName": "Iran",
+        "country_id": "97"
+    },
+    {
+        "name": "巴哈马",
+        "enName": "Bahamas",
+        "country_id": "14"
+    },
+    {
+        "name": "厄瓜多尔",
+        "enName": "Ecuador",
+        "country_id": "60"
+    },
+    {
+        "name": "阿塞拜疆",
+        "enName": "Azerbaijan",
+        "country_id": "13"
+    },
+    {
+        "name": "尼日利亚",
+        "enName": "Nigeria",
+        "country_id": "149"
+    },
+    {
+        "name": "塞内加尔",
+        "enName": "Senegal",
+        "country_id": "177"
+    },
+    {
+        "name": "格鲁吉亚",
+        "enName": "Georgia",
+        "country_id": "75"
+    },
+    {
+        "name": "牙买加",
+        "enName": "Jamaica",
+        "country_id": "102"
+    },
+    {
+        "name": "哥斯达黎加",
+        "enName": "Costa Rica",
+        "country_id": "50"
+    },
+    {
+        "name": "图瓦卢",
+        "enName": "Tuvalu",
+        "country_id": "209"
+    },
+    {
+        "name": "泰国",
+        "enName": "Thailand",
+        "country_id": "200"
+    },
+    {
+        "name": "格林纳达",
+        "enName": "Grenada",
+        "country_id": "82"
+    },
+    {
+        "name": "密克罗尼西亚",
+        "enName": "Micronesia",
+        "country_id": "132"
+    },
+    {
+        "name": "安圭拉",
+        "enName": "Anguilla",
+        "country_id": "992793"
+    },
+    {
+        "name": "纳米比亚",
+        "enName": "Namibia",
+        "country_id": "140"
+    },
+    {
+        "name": "纽埃",
+        "enName": "Niue",
+        "country_id": "150"
+    },
+    {
+        "name": "卡塔尔",
+        "enName": "Qatar",
+        "country_id": "169"
+    },
+    {
+        "name": "斯威士兰",
+        "enName": "Swaziland",
+        "country_id": "193"
+    },
+    {
+        "name": "百慕大",
+        "enName": "Bermuda",
+        "country_id": "21"
+    },
+    {
+        "name": "韩国",
+        "enName": "Korea",
+        "country_id": "105"
+    },
+    {
+        "name": "索马里",
+        "enName": "Somalia",
+        "country_id": "184"
+    },
+    {
+        "name": "莫桑比克",
+        "enName": "Mozambique",
+        "country_id": "139"
+    },
+    {
+        "name": "日本",
+        "enName": "Japan",
+        "country_id": "103"
+    },
+    {
+        "name": "丹麦",
+        "enName": "Denmark",
+        "country_id": "56"
+    },
+    {
+        "name": "尼加拉瓜",
+        "enName": "Nicaragua",
+        "country_id": "147"
+    },
+    {
+        "name": "沙特阿拉伯",
+        "enName": "Saudi Arabia",
+        "country_id": "176"
+    },
+    {
+        "name": "布隆迪",
+        "enName": "Burundi",
+        "country_id": "33"
+    },
+    {
+        "name": "圣多美和普林西比",
+        "enName": "Sao Tome and Principe",
+        "country_id": "983620"
+    },
+    {
+        "name": "摩纳哥",
+        "enName": "Monaco",
+        "country_id": "135"
+    },
+    {
+        "name": "越南",
+        "enName": "Vietnam",
+        "country_id": "220"
+    },
+    {
+        "name": "法属圭亚那",
+        "enName": "French Guiana",
+        "country_id": "70"
+    },
+    {
+        "name": "巴巴多斯",
+        "enName": "Barbados",
+        "country_id": "17"
+    },
+    {
+        "name": "波兰",
+        "enName": "Poland",
+        "country_id": "166"
+    },
+    {
+        "name": "阿根廷",
+        "enName": "Argentina",
+        "country_id": "8"
+    },
+    {
+        "name": "多米尼加",
+        "enName": "The Dominican Rep.",
+        "country_id": "58"
+    },
+    {
+        "name": "中国台湾",
+        "enName": "Taiwan(China)",
+        "country_id": "198"
+    },
+    {
+        "name": "马约特岛",
+        "enName": "Mayotte",
+        "country_id": "307"
+    },
+    {
+        "name": "汤加",
+        "enName": "Tonga",
+        "country_id": "203"
+    },
+    {
+        "name": "欧亚经济联盟",
+        "enName": "Eurasian Economic Union",
+        "country_id": "10980625"
+    },
+    {
+        "name": "赞比亚",
+        "enName": "Zambia",
+        "country_id": "228"
+    }
+]
